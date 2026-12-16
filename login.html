@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>登录注册 | 绵竹年画</title>
+  <meta name="description" content="绵竹年画网站登录与注册页面，用于课程作业演示。">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ========== 页头导航 ========== -->
+  <header class="site-head">
+    <div class="container head-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-seal">绵竹</span>
+        <span class="brand-txt">
+          <strong>绵竹年画</strong>
+          <span>Mianzhu New Year Painting</span>
+        </span>
+      </a>
+
+      <button class="nav-toggle" aria-label="展开导航" aria-expanded="false"><span></span></button>
+
+      <nav class="nav">
+        <a href="index.html">首页</a>
+        <a href="history.html">历史源流</a>
+        <a href="craft.html">针线工艺</a>
+        <div class="nav-item">
+          <a href="gallery.html">作品鉴赏<i class="caret"></i></a>
+          <div class="drop">
+            <a href="gallery.html">年画长廊 · 九幅</a>
+            <a href="work-menshen.html">门神：秦琼与尉迟恭</a>
+            <a href="work-tongzi.html">年年有余：抱鱼童子</a>
+            <a href="work-xiqu.html">戏曲故事：墙上连环画</a>
+            <a href="work-screen.html">四条屏：堂屋四季</a>
+          </div>
+        </div>
+        <div class="nav-item">
+          <a href="heritage.html">匠心传承<i class="caret"></i></a>
+          <div class="drop">
+            <a href="heritage.html">传承人一览</a>
+            <a href="craft.html">五道工序</a>
+            <a href="heritage.html">年画村与年画节</a>
+            <a href="creative.html">预约一次体验</a>
+          </div>
+        </div>
+        <a href="creative.html">体验文创</a>
+        <a href="login.html" class="nav-cta active">登录注册</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ========== 登录 / 注册 ========== -->
+  <main class="auth-wrap">
+    <div class="auth-media" role="img" aria-label="老木桌上摊着一幅没装裱好的抱鱼娃娃年画，旁边是油灯、茶碗和刻版">
+      <div class="auth-media-txt">
+        <span class="en">Members · Since 2006</span>
+        <h1>进来坐坐，<br>看一张画怎么活下来</h1>
+        <p>注册之后可以收藏年画、记下体验课预约，也会收到年画节的提醒。缺的不是观众，是常来的人。</p>
+      </div>
+    </div>
+
+    <div class="auth-panel">
+      <div class="auth-box">
+        <div class="auth-tabs" data-auth-tabs>
+          <button class="on" data-auth="login">登录</button>
+          <button data-auth="reg">注册</button>
+        </div>
+
+        <!-- 登录 -->
+        <form class="auth-form on" id="login" novalidate>
+          <h2 class="welcome">欢迎回来</h2>
+          <p class="welcome-sub">用注册时的邮箱和密码登录</p>
+
+          <div class="auth-field">
+            <label for="login-email">邮箱地址</label>
+            <input type="email" id="login-email" name="login-email" placeholder="请输入你的邮箱" autocomplete="username">
+          </div>
+
+          <div class="auth-field">
+            <label for="login-pass">密码</label>
+            <input type="password" id="login-pass" name="login-pass" placeholder="请输入密码" autocomplete="current-password">
+          </div>
+
+          <div class="auth-row">
+            <label><input type="checkbox" name="remember"> 记住我</label>
+            <a href="login.html">忘记密码？</a>
+          </div>
+
+          <button type="submit" class="btn-block">登 录</button>
+
+          <p class="auth-foot">还没有账号？<a href="login.html" data-goto="reg">去注册</a></p>
+          <p class="auth-foot" style="margin-top:8px;color:var(--ink-light)">本站为课程作业，表单不会真实提交</p>
+        </form>
+
+        <!-- 注册 -->
+        <form class="auth-form" id="reg" novalidate>
+          <h2 class="welcome">第一次来</h2>
+          <p class="welcome-sub">填四项就好，剩下的慢慢看</p>
+
+          <div class="auth-field">
+            <label for="reg-name">昵称</label>
+            <input type="text" id="reg-name" name="reg-name" placeholder="怎么称呼你">
+          </div>
+
+          <div class="auth-field">
+            <label for="reg-email">邮箱地址</label>
+            <input type="email" id="reg-email" name="reg-email" placeholder="用于登录与找回密码">
+          </div>
+
+          <div class="auth-field">
+            <label for="reg-tel">手机号</label>
+            <input type="tel" id="reg-tel" name="reg-tel" placeholder="11 位手机号">
+            <span class="hint">只用于预约确认，不会公开</span>
+          </div>
+
+          <div class="auth-field">
+            <label for="reg-pass">设置密码</label>
+            <input type="password" id="reg-pass" name="reg-pass" placeholder="至少 6 位">
+          </div>
+
+          <div class="auth-field">
+            <label for="reg-pass2">确认密码</label>
+            <input type="password" id="reg-pass2" name="reg-pass2" placeholder="再输一次">
+          </div>
+
+          <div class="auth-row">
+            <label><input type="checkbox" name="agree"> 我已阅读并同意《用户协议》</label>
+          </div>
+
+          <button type="submit" class="btn-block">注 册</button>
+
+          <p class="auth-foot">已经有账号？<a href="login.html" data-goto="login">直接登录</a></p>
+        </form>
+      </div>
+    </div>
+  </main>
+
+  <!-- ========== 页脚 ========== -->
+  <footer class="site-foot">
+    <div class="container">
+      <div class="foot-top">
+        <div class="foot-brand">
+          <span class="brand-seal">绵竹</span>
+          <strong>绵竹年画</strong>
+          <p>中国四大木版年画之一。木版印线，手工彩绘，一版一色，千画千面。</p>
+        </div>
+
+        <div class="foot-col">
+          <h4>栏目</h4>
+          <ul>
+            <li><a href="history.html">历史源流</a></li>
+            <li><a href="craft.html">针线工艺</a></li>
+            <li><a href="gallery.html">作品鉴赏</a></li>
+            <li><a href="heritage.html">匠心传承</a></li>
+            <li><a href="creative.html">体验文创</a></li>
+          </ul>
+        </div>
+
+        <div class="foot-col">
+          <h4>制作人</h4>
+          <p>制作人：李雪<br>班级：计xxx班<br>学号：2xxx4</p>
+        </div>
+
+        <div class="foot-col">
+          <h4>联系方式</h4>
+          <p>邮箱：3xxxm<br>QQ：3xxx7<br>地址：中国 · 四川绵竹</p>
+        </div>
+      </div>
+
+      <div class="foot-bottom">
+        <span>© <span data-year>2026</span> 绵竹年画 · 弘扬中国传统文化课程作业 · 版权所有</span>
+        <span>本站图片为教学示意，不作商业用途</span>
+      </div>
+    </div>
+  </footer>
+
+  <button class="to-top" aria-label="回到顶部">↑</button>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

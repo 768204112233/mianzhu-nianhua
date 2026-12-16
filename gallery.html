@@ -1,0 +1,416 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>作品鉴赏 | 绵竹年画</title>
+  <meta name="description" content="门神、童子、仕女、戏曲、福禄寿、钟馗、财神、四条屏、老鼠嫁女——绵竹年画长廊式作品鉴赏，附看图方法与画诀。">
+  <link rel="stylesheet" href="css/style.css">
+  <script>
+    /* 从作品页点「回到九个故事」回来时，直接落在下面那张卡上：
+       把全站的平滑滚动临时关掉，浏览器一次到位，不会先停在长廊再滚下来。 */
+    if (/[?&]story=\d/.test(location.search) || /^#story-\d/.test(location.hash)) {
+      document.documentElement.style.scrollBehavior = "auto";
+    }
+  </script>
+</head>
+<body>
+
+    <!-- ========== 页头导航 ========== -->
+  <header class="site-head">
+    <div class="container head-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-seal">绵竹</span>
+        <span class="brand-txt">
+          <strong>绵竹年画</strong>
+          <span>Mianzhu New Year Painting</span>
+        </span>
+      </a>
+
+      <button class="nav-toggle" aria-label="展开导航" aria-expanded="false"><span></span></button>
+
+      <nav class="nav">
+        <a href="index.html">首页</a>
+        <a href="history.html">历史源流</a>
+        <a href="craft.html">针线工艺</a>
+        <div class="nav-item current">
+          <a href="gallery.html" class="active">作品鉴赏<i class="caret"></i></a>
+          <div class="drop">
+            <a href="gallery.html">年画长廊 · 九幅</a>
+            <a href="work-menshen.html">门神：秦琼与尉迟恭</a>
+            <a href="work-tongzi.html">年年有余：抱鱼童子</a>
+            <a href="work-xiqu.html">戏曲故事：墙上连环画</a>
+            <a href="work-screen.html">四条屏：堂屋四季</a>
+          </div>
+        </div>
+        <div class="nav-item">
+          <a href="heritage.html">匠心传承<i class="caret"></i></a>
+          <div class="drop">
+            <a href="heritage.html">传承人一览</a>
+            <a href="craft.html">五道工序</a>
+            <a href="heritage.html">年画村与年画节</a>
+            <a href="creative.html">预约一次体验</a>
+          </div>
+        </div>
+        <a href="creative.html">体验文创</a>
+        <a href="login.html" class="nav-cta">登录注册</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="page-hero">
+    <div class="page-hero-bg" style="background-image:url('images/gallery/hall.jpg')"></div>
+    <div class="container">
+      <p class="crumb"><a href="index.html">首页</a><span>/</span>作品鉴赏</p>
+      <h1>作品鉴赏</h1>
+      <span class="en">Selected Works</span>
+      <p class="lead">九幅画挂在一条走廊上。左右拖动，一幅一幅往前走——像翻一本画册，也像在一间老展厅里慢慢踱过去。点开一幅能放大看细节。</p>
+    </div>
+    <div class="hero-tag"><span>国家级非物质文化遗产</span><b>绵竹</b></div>
+    <div class="pattern-band"></div>
+  </section>
+
+  <!-- 长廊作品集 -->
+  <section class="corridor">
+    <div class="container corridor-head">
+      <div>
+        <p class="eyebrow">The Long Corridor</p>
+        <h2>年画长廊</h2>
+        <p>按张贴位置排列：大门、堂屋、内室、条屏。每幅画下面写了它该贴在哪儿、为什么这么画——图片只作展示，点一下可以放大看细节。</p>
+      </div>
+      <div class="corridor-tools">
+        <span class="corridor-idx"><b data-idx>01</b> / <span data-total>9</span></span>
+        <button class="cbtn prev" aria-label="上一幅">←</button>
+        <button class="cbtn next" aria-label="下一幅">→</button>
+      </div>
+    </div>
+
+    <div class="corridor-track" data-track tabindex="0" aria-label="年画长廊，可横向滚动">
+      <figure id="pane-01" class="pane work" data-lb>
+        <div class="pane-img"><img src="images/works/menshen.jpg" alt="绵竹年画门神：披甲武将，手持长柄兵器"></div>
+        <figcaption class="pane-cap">
+          <span class="pane-no">01</span>
+          <h3>门神</h3>
+          <span class="pane-type">门画 · 武门神</span>
+          <span class="pane-note">大门两侧成对张贴，多为秦琼、尉迟恭。脸圆、眉立、甲胄满绘，压得住门。</span>
+        </figcaption>
+      </figure>
+
+      <figure id="pane-02" class="pane work" data-lb>
+        <div class="pane-img"><img src="images/works/tongzi.jpg" alt="绵竹年画童子抱鱼，题为年年有余"></div>
+        <figcaption class="pane-cap">
+          <span class="pane-no">02</span>
+          <h3>年年有余</h3>
+          <span class="pane-type">斗方 · 童子</span>
+          <span class="pane-note">两个胖娃娃各抱一条大红鲤，四周牡丹、寿桃、喜鹊围满。婚房、睡房门上最常见。</span>
+        </figcaption>
+      </figure>
+
+      <figure id="pane-03" class="pane work" data-lb>
+        <div class="pane-img"><img src="images/works/shinv.jpg" alt="绵竹年画仕女图，清代妆束，手拈红花"></div>
+        <figcaption class="pane-cap">
+          <span class="pane-no">03</span>
+          <h3>仕女</h3>
+          <span class="pane-type">屏堂 · 美人</span>
+          <span class="pane-note">遵道乡一路的看家题材。云鬟高挽、细眉长眼，衣纹一笔到底，最见白描功底。</span>
+        </figcaption>
+      </figure>
+
+      <figure id="pane-04" class="pane work" data-lb>
+        <div class="pane-img"><img src="images/works/xiqu.jpg" alt="绵竹年画戏曲故事，武生与旦角同台"></div>
+        <figcaption class="pane-cap">
+          <span class="pane-no">04</span>
+          <h3>戏曲故事</h3>
+          <span class="pane-type">杂条 · 戏出</span>
+          <span class="pane-note">照川剧剧目画成，一亮相一定格。明清以后大量出现，是贴在墙上的“连环画”。</span>
+        </figcaption>
+      </figure>
+
+      <figure id="pane-05" class="pane work" data-lb>
+        <div class="pane-img"><img src="images/works/fulushou.jpg" alt="绵竹年画福禄寿三星中堂，祥云团花构图"></div>
+        <figcaption class="pane-cap">
+          <span class="pane-no">05</span>
+          <h3>福禄寿三星</h3>
+          <span class="pane-type">中堂 · 吉庆</span>
+          <span class="pane-note">堂屋正中悬挂。寿星捧桃居中，福星抱子、禄星持笏，团花与祥云围成一个圆。</span>
+        </figcaption>
+      </figure>
+
+      <figure id="pane-06" class="pane work" data-lb>
+        <div class="pane-img"><img src="images/works/zhongkui.jpg" alt="绵竹年画钟馗，黑面红袍，执剑持扇"></div>
+        <figcaption class="pane-cap">
+          <span class="pane-no">06</span>
+          <h3>钟馗</h3>
+          <span class="pane-type">门画 · 镇宅</span>
+          <span class="pane-note">端午与年节都贴。黑面、虬髯、大红袍，一手剑一手扇，凶得有理，镇的是邪祟。</span>
+        </figcaption>
+      </figure>
+
+      <figure id="pane-07" class="pane work" data-lb>
+        <div class="pane-img"><img src="images/works/laoshu.jpg" alt="绵竹年画老鼠嫁女，鼠队抬轿吹打送亲"></div>
+        <figcaption class="pane-cap">
+          <span class="pane-no">07</span>
+          <h3>老鼠嫁女</h3>
+          <span class="pane-type">斗方 · 谐趣</span>
+          <span class="pane-note">绵竹年画里最俏皮的一路。鼠队抬轿、吹唢呐、提灯笼，把人间婚事搬到鼠身上。</span>
+        </figcaption>
+      </figure>
+
+      <figure id="pane-08" class="pane work pane-plain" data-lb>
+        <div class="pane-img"><img src="images/works/caishen.jpg" alt="绵竹年画财神中堂，红袍捧元宝，两侧童子与武将"></div>
+        <figcaption class="pane-cap">
+          <span class="pane-no">08</span>
+          <h3>财神</h3>
+          <span class="pane-type">中堂 · 财神</span>
+          <span class="pane-note">红袍、宝冠、手捧金元宝，左右站善财童子与武将。构图严格对称，靠下方回纹边框收住画面。</span>
+        </figcaption>
+      </figure>
+
+      <figure id="pane-09" class="pane work pane-plain" data-lb>
+        <div class="pane-img"><img src="images/works/screen.jpg" alt="绵竹年画四条屏，梅荷菊茶配喜鹊黄莺"></div>
+        <figcaption class="pane-cap">
+          <span class="pane-no">09</span>
+          <h3>四条屏</h3>
+          <span class="pane-type">条屏 · 花鸟</span>
+          <span class="pane-note">四幅一组，梅、荷、菊、茶配应季的鸟。挂在堂屋两侧的墙上，四季就都有了。</span>
+        </figcaption>
+      </figure>
+
+      
+    </div>
+
+    <p class="corridor-hint">← 拖动 / 方向键 / 右上箭头 →</p>
+
+    <!-- 看画配乐：不放播放器，进长廊自动响起，滚出长廊即停 -->
+    <audio id="gallery-bgm" preload="auto" loop hidden>
+      <source src="audio/nianhua-gallery.mp3" type="audio/mpeg">
+      你的浏览器不支持 audio 标签，请更换浏览器或下载音频。
+    </audio>
+  </section>
+
+
+  <!-- 九幅索引 -->
+  <section class="section paper2">
+    <div class="container">
+      <div class="sec-head">
+        <p class="eyebrow">Nine Works</p>
+        <h2 class="sec-title">九幅画，九个故事</h2>
+        <p class="sec-desc">长廊适合慢慢走，这一页适合挑着看。点任意一幅，进入它的故事页：题材从哪来、画的时候讲究什么、该贴在哪扇门哪面墙上。</p>
+        <div class="rule"></div>
+      </div>
+
+      <div class="work-grid">
+        <a class="wcard" id="story-01" href="work-menshen.html">
+          <div class="wcard-img"><img src="images/works/menshen.jpg" alt="门神"></div>
+          <span class="wtag">门画 · 武</span>
+          <h3>01 · 门神</h3>
+          <p>秦琼与尉迟恭，脸对脸守住两扇大门。</p>
+          <span class="more">读故事 →</span>
+        </a>
+        <a class="wcard" id="story-02" href="work-tongzi.html">
+          <div class="wcard-img"><img src="images/works/tongzi.jpg" alt="年年有余"></div>
+          <span class="wtag">斗方 · 童子</span>
+          <h3>02 · 年年有余</h3>
+          <p>两个胖娃娃各抱一条大红鲤，最讨喜的斗方。</p>
+          <span class="more">读故事 →</span>
+        </a>
+        <a class="wcard" id="story-03" href="work-shinv.html">
+          <div class="wcard-img"><img src="images/works/shinv.jpg" alt="仕女"></div>
+          <span class="wtag">屏堂 · 美人</span>
+          <h3>03 · 仕女</h3>
+          <p>云鬟细眉，衣纹一笔到底，绵竹的“美人画”。</p>
+          <span class="more">读故事 →</span>
+        </a>
+        <a class="wcard" id="story-04" href="work-xiqu.html">
+          <div class="wcard-img"><img src="images/works/xiqu.jpg" alt="戏曲故事"></div>
+          <span class="wtag">杂条 · 戏文</span>
+          <h3>04 · 戏曲故事</h3>
+          <p>照川剧剧目画的“墙上连环画”，一亮相一定格。</p>
+          <span class="more">读故事 →</span>
+        </a>
+        <a class="wcard" id="story-05" href="work-fulushou.html">
+          <div class="wcard-img"><img src="images/works/fulushou.jpg" alt="福禄寿三星"></div>
+          <span class="wtag">中堂 · 三星</span>
+          <h3>05 · 福禄寿三星</h3>
+          <p>堂屋正中的中堂，把一年的愿望一次说完。</p>
+          <span class="more">读故事 →</span>
+        </a>
+        <a class="wcard" id="story-06" href="work-zhongkui.html">
+          <div class="wcard-img"><img src="images/works/zhongkui.jpg" alt="钟馗"></div>
+          <span class="wtag">门后 · 镇宅</span>
+          <h3>06 · 钟馗</h3>
+          <p>黑面红袍，剑扇交叉，贴在门背后的镇宅神。</p>
+          <span class="more">读故事 →</span>
+        </a>
+        <a class="wcard" id="story-07" href="work-laoshu.html">
+          <div class="wcard-img"><img src="images/works/laoshu.jpg" alt="老鼠嫁女"></div>
+          <span class="wtag">杂条 · 故事</span>
+          <h3>07 · 老鼠嫁女</h3>
+          <p>S 形送亲队伍，把人间婚俗搬给老鼠。</p>
+          <span class="more">读故事 →</span>
+        </a>
+        <a class="wcard" id="story-08" href="work-caishen.html">
+          <div class="wcard-img"><img src="images/works/caishen.jpg" alt="财神"></div>
+          <span class="wtag">中堂 · 财神</span>
+          <h3>08 · 财神</h3>
+          <p>红袍捧元宝，严格对称，商家堂屋的标配。</p>
+          <span class="more">读故事 →</span>
+        </a>
+        <a class="wcard" id="story-09" href="work-screen.html">
+          <div class="wcard-img"><img src="images/works/screen.jpg" alt="四条屏"></div>
+          <span class="wtag">条屏 · 四季</span>
+          <h3>09 · 四条屏</h3>
+          <p>梅荷菊茶四幅一组，挂在堂屋两侧的四季。</p>
+          <span class="more">读故事 →</span>
+        </a>
+      </div>
+    </div>
+  </section>
+  <!-- 体裁说明 -->
+  <section class="section">
+    <div class="container">
+      <div class="sec-head">
+        <p class="eyebrow">Where It Hangs</p>
+        <h2 class="sec-title">贴在门上、墙上的中国年</h2>
+        <p class="sec-desc">绵竹年画的体裁按张贴位置分：大门贴门画，堂屋挂中堂、条屏，内室贴斗方。画什么、怎么画，先由它贴在哪决定。</p>
+        <div class="rule"></div>
+      </div>
+
+      <div class="duo">
+        <div>
+          <h4>大门口：门画</h4>
+          <p>成对张贴，左右对称，人物要“歪”——眉眼外张、身架撑开，站在门外一米也看得清。</p>
+          <p>武门神披甲执兵，文门神捧笏戴冠；丧期贴素门神，颜色收敛。</p>
+        </div>
+        <div>
+          <h4>堂屋里：中堂与条屏</h4>
+          <p>中堂挂正中，福禄寿、财神、三星居多，构图求稳；条屏成组悬挂，一节一节讲故事。</p>
+          <p>内室、厨房则贴斗方与杂条，题材轻，童子、仕女、戏出、老鼠嫁女都在这里。</p>
+        </div>
+      </div>
+
+      <p class="note"><b>注</b>同一幅稿子，换个尺寸、换个张贴位置，人物开相和配色都会跟着变——“量体裁衣”是绵竹年画的规矩，不是随便放大缩小。</p>
+    </div>
+  </section>
+
+  <!-- 看画四步 -->
+  <section class="section paper2">
+    <div class="container split">
+      <div class="split-body">
+        <p class="eyebrow">How to Look</p>
+        <h2>看年画，<br>按这个顺序看才不会白看</h2>
+        <p>年画不是纯欣赏的画，它先有功能、再有美感。所以看的时候，先问它贴在哪、给谁看，再谈笔法。</p>
+        <ol class="num-list">
+          <li><strong>看线</strong>：墨线是不是一口气走完，衣纹有没有断、有没有抖。</li>
+          <li><strong>看色</strong>：大色块是否用原色，红绿相撞有没有被金线压住。</li>
+          <li><strong>看脸</strong>：开相是否“上相粉”均匀，眼睛点睛后有没有神。</li>
+          <li><strong>看题</strong>：题款、印章、谐音梗，往往藏着这幅画的真正用意。</li>
+        </ol>
+        <p class="note"><b>小窍门</b>把手机举到与画平齐、退后两步看整体气势，再凑近看线条——先远后近，和当年贴在门上被人看的方式最接近。</p>
+      </div>
+      <div class="split-media">
+        <div class="mounted">
+          <img src="images/works/tongzi.jpg" alt="童子抱鱼年画局部，可看清线条与色块">
+        </div>
+        <p class="caption">《年年有余》局部：墨线先定形，红绿填进去，最后用白粉提亮脸颊与鱼鳞。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 赏析折叠 -->
+  <section class="section">
+    <div class="container">
+      <div class="sec-head">
+        <p class="eyebrow">Close Reading</p>
+        <h2 class="sec-title">四幅画的细读</h2>
+        <p class="sec-desc">点开看每幅画的门道。文字不长，但都是能对着画找出来的细节。</p>
+        <div class="rule"></div>
+      </div>
+
+      <div class="faq">
+        <details>
+          <summary>《迎春图》：四百六十个人的年</summary>
+          <div class="faq-body">
+            清光绪二十九年除夕，绵竹富商杜晋成请画师黄瑞鹄画一幅迎春图。黄瑞鹄以绵竹街巷为背景，历时两年完成，原画长六米，后揭裱为《迎春》《报春》《游春》《打春》四卷，每卷纵 48 厘米、横 150 厘米，画中四百六十余个身份各异的人物：坐轿的知县、牵牛的牧童、算命的先生、卖花生的小贩。它是国内仅见全景式表现“迎春”民俗的年画长卷，现藏绵竹市博物馆，为国家一级文物。
+          </div>
+        </details>
+
+        <details>
+          <summary>《老鼠嫁女》：一场荒诞又认真的婚礼</summary>
+          <div class="faq-body">
+            鼠队抬花轿、吹唢呐、打灯笼，新郎骑马披红，新娘端坐轿中——整套人间婚俗被原样搬给老鼠。绵竹年画里这类谐趣题材不少，看着热闹，其实是把日子里的规矩用玩笑讲一遍。构图常用 S 形队列，人物小而密，考验刻版的耐心。
+          </div>
+        </details>
+
+        <details>
+          <summary>《钟馗》：为什么凶相也能当年画</summary>
+          <div class="faq-body">
+            钟馗黑面虬髯、红袍执剑，是镇宅辟邪的门画。绵竹年画处理这类凶神有分寸：面目虽凶，身段却是夸张的、带点滑稽的，孩子看了不怕。红与黑的对撞最见配色功力，青绿云纹一压，画面就稳了。
+          </div>
+        </details>
+
+        <details>
+          <summary>《仕女》：一笔衣纹里的功夫</summary>
+          <div class="faq-body">
+            仕女画最考白描。衣纹从肩到裙摆要一笔贯通，起笔重、收笔轻，转折处不能断气。开脸时妇女只用白粉，不上肉色，脸颊靠鸳鸯笔扫一点桃红，眉眼细而长——所谓“睡房门要乖”，乖就乖在这张脸上。
+          </div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- 画诀 -->
+  <section class="section paper2">
+    <div class="container">
+      <blockquote class="pull">
+        <p>“大门要歪，睡房门要乖。”</p>
+        <cite>绵竹年画人物造型画诀。“歪”是威严，“乖”是讨喜，一张脸怎么画，先看它贴在哪扇门上。</cite>
+      </blockquote>
+    </div>
+  </section>
+
+  <footer class="site-foot">
+    <div class="container">
+      <div class="foot-top">
+        <div class="foot-brand">
+          <span class="brand-seal">绵竹</span>
+          <strong>绵竹年画</strong>
+          <p>中国四大木版年画之一。木版印线，手工彩绘，一版一色，千画千面。</p>
+        </div>
+        <div class="foot-col">
+          <h4>栏目</h4>
+          <ul>
+            <li><a href="index.html">首页</a></li>
+            <li><a href="history.html">历史源流</a></li>
+            <li><a href="craft.html">针线工艺</a></li>
+            <li><a href="heritage.html">匠心传承</a></li>
+            <li><a href="creative.html">体验文创</a></li>
+          </ul>
+        </div>
+        <div class="foot-col">
+          <h4>制作人</h4>
+          <p>制作人：李雪<br>班级：计xxx班<br>学号：2xxx4</p>
+        </div>
+        <div class="foot-col">
+          <h4>联系方式</h4>
+          <p>邮箱：3xxxm<br>QQ：3xxx7<br>地址：中国 · 四川绵竹</p>
+        </div>
+      </div>
+      <div class="foot-bottom">
+        <span>© <span data-year>2026</span> 绵竹年画 · 弘扬中国传统文化课程作业 · 版权所有</span>
+        <span>本站图片为教学示意，不作商业用途</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- 灯箱 -->
+  <div class="lightbox" role="dialog" aria-label="作品大图">
+    <button class="lightbox-close" aria-label="关闭">×</button>
+    <img src="images/works/menshen.jpg" alt="">
+    <p class="lightbox-cap"></p>
+  </div>
+
+  <button class="to-top" aria-label="回到顶部">↑</button>
+  <script src="js/main.js"></script>
+</body>
+</html>
