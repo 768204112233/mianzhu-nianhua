@@ -761,6 +761,15 @@
       /* 亮着直到用户自己动一下，免得回来之后找不到停在哪张 */
       window.addEventListener("wheel", dropHit, { once: true, passive: true });
       window.addEventListener("touchstart", dropHit, { once: true, passive: true });
+      /* 页面图片加载完再把卡片拉到视口正中，避免原生锚点按加载前的布局停在偏上位置 */
+      var land = function () {
+        hitCard.scrollIntoView({ block: "center", behavior: "auto" });
+      };
+      if (document.readyState === "complete") {
+        land();
+      } else {
+        window.addEventListener("load", land);
+      }
     }
   }
 
