@@ -947,9 +947,9 @@ table.data td .tag{
 .product p{font-size:13px;line-height:1.8;margin-top:6px}
 .product .price{display:block;margin-top:10px;font-family:var(--serif);font-size:16px;color:var(--zhu-deep)}
 
-.form-wrap{display:grid;grid-template-columns:.85fr 1.15fr;gap:64px;align-items:start}
+.form-wrap{display:grid;grid-template-columns:.85fr 1.15fr;gap:64px;align-items:stretch}
 
-.form-card{background:#FBF7EC;border:1px solid var(--line);padding:44px}
+.form-card{background:#FBF7EC;border:1px solid var(--line);padding:44px;flex:1}
 .form-row{display:grid;grid-template-columns:1fr 1fr;gap:20px}
 .field{margin-bottom:20px}
 .field label{display:block;font-size:12.5px;letter-spacing:1.4px;color:var(--ink-light);margin-bottom:8px}
@@ -1007,9 +1007,10 @@ input[type=radio],input[type=checkbox]{accent-color:var(--zhu);width:15px;height
 .info-list li:last-child{border-bottom:0}
 .info-list span{color:var(--ink-light);font-size:12.5px;letter-spacing:1.4px}
 
-/* 左列补充场景图，平衡预约表单左右高度 */
-.aside-media{margin-top:26px}
-.aside-media img{width:100%;border:1px solid var(--line);background:#FBF7EC;padding:10px;border-radius:2px;display:block}
+/* 左列文字+周边图，与右列表单顶底对齐：左列纵向排列，图片填满剩余空间 */
+.aside-col{display:flex;flex-direction:column;min-width:0}
+.aside-media{flex:1;display:flex;flex-direction:column;margin-top:26px}
+.aside-media img{flex:1;min-height:0;width:100%;object-fit:cover;border:1px solid var(--line);background:#FBF7EC;padding:10px;border-radius:2px;display:block}
 .aside-media figcaption{margin-top:10px;font-size:12.5px;color:var(--ink-light);letter-spacing:.6px}
 .req{color:var(--zhu);margin-left:2px}
 
@@ -1065,6 +1066,9 @@ input[type=radio],input[type=checkbox]{accent-color:var(--zhu);width:15px;height
   .form-wrap{grid-template-columns:1fr;gap:40px}
   .split.reverse .split-media{order:0}
   .split-media.offset-lead{margin-top:0}
+  .aside-col{display:block}
+  .aside-media{display:block}
+  .aside-media img{flex:none;min-height:0}
   .gallery{grid-template-columns:repeat(2,1fr)}
   .product-grid{grid-template-columns:repeat(2,1fr)}
   .stat-row{grid-template-columns:repeat(2,1fr)}
