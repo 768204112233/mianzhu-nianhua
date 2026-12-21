@@ -415,6 +415,14 @@ input,select,textarea{font:inherit;color:inherit}
 
 .page-hero .container{position:relative;z-index:2;padding-bottom:52px}
 
+/* 匠心传承页：减弱遮罩与模糊，让师徒两人与手上的年画看得清 */
+.page-hero--clear .page-hero-bg{filter:blur(.4px) saturate(1.05)}
+.page-hero--clear::after{
+  background:
+    linear-gradient(180deg,rgba(12,8,6,.36) 0%,rgba(12,8,6,.2) 42%,rgba(12,8,6,.55) 100%),
+    rgba(12,8,6,.1);
+}
+
 .crumb{
   font-size:12px;
   letter-spacing:1.6px;
@@ -1519,8 +1527,12 @@ input[type=radio],input[type=checkbox]{accent-color:var(--zhu);width:15px;height
 }
 /* 首页长廊导引：两幅竖幅中堂，按竖幅比例裁，保留人物头部 */
 .pair-works{grid-template-columns:1fr 1fr}
+.pair-works figure{overflow:hidden}
 .pair-works img{aspect-ratio:3/4;object-position:top center}
 .pair-works figure:last-child img{aspect-ratio:3/4}
+/* 两幅统一到相近的暖亮基调：左幅略收；右幅提亮去灰并裁掉四周旧木板边框，避免一明一暗 */
+.pair-works figure:first-child img{filter:brightness(.98) saturate(1.05)}
+.pair-works figure:last-child img{filter:brightness(1.12) contrast(1.03) saturate(1.1) sepia(.05);transform:scale(1.25)}
 @media (max-width:768px){
   .pair{grid-template-columns:1fr;gap:22px}
   .pair figure:last-child img{aspect-ratio:4/3}
@@ -1937,6 +1949,8 @@ input[type=radio],input[type=checkbox]{accent-color:var(--zhu);width:15px;height
 }
 .tab-cols{display:grid;grid-template-columns:1.05fr .95fr;gap:40px;align-items:start}
 .tab-cols img{width:100%;border:1px solid var(--line);background:#FBF7EC;padding:10px}
+/* 竖幅财神图收窄，避免占满右列显得过大；顶部与左侧文字对齐 */
+.tab-cols img.img-sm{max-width:330px;align-self:start}
 .tab-panel ul{margin-top:14px}
 .tab-panel ul li{
   position:relative;padding-left:18px;margin-bottom:9px;
