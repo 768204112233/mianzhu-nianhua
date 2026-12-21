@@ -470,49 +470,80 @@
 
   if (form) {
     var msg = form.querySelector(".form-msg");
+    var btn = form.querySelector("button[type=submit]");
+    var date = form.querySelector("#date");
+    var tel = form.querySelector("#tel");
+
+    // 到访日期不能选今天之前
+    var today = new Date();
+    var todayStr = today.getFullYear() + "-" +
+      String(today.getMonth() + 1).padStart(2, "0") + "-" +
+      String(today.getDate()).padStart(2, "0");
+    date.min = todayStr;
+
+    // 手机号只保留数字，最多 11 位
+    tel.addEventListener("input", function () {
+      tel.value = tel.value.replace(/\D/g, "").slice(0, 11);
+    });
+
+    var show = function (text, isErr) {
+      msg.textContent = text;
+      msg.classList.toggle("err", !!isErr);
+      msg.classList.add("on");
+    };
+
+    var markInvalid = function (el) {
+      el.classList.add("invalid");
+      var clear = function () { el.classList.remove("invalid"); };
+      el.addEventListener("input", clear);
+      el.addEventListener("change", clear);
+    };
 
     form.addEventListener("submit", function (e) {
       e.preventDefault();
 
       var name = form.querySelector("#name");
-      var tel = form.querySelector("#tel");
-      var date = form.querySelector("#date");
       var people = form.querySelector("#people");
-      var msgBox = msg;
 
-      var show = function (text, isErr) {
-        msgBox.textContent = text;
-        msgBox.classList.toggle("err", !!isErr);
-        msgBox.classList.add("on");
-      };
+      // 清掉上一次的错误标记
+      [name, tel, date, people].forEach(function (el) { el.classList.remove("invalid"); });
 
       if (!name.value.trim()) {
         show("请填写联系人姓名。", true);
+        markInvalid(name);
         name.focus();
         return;
       }
 
-      var telOk = /^1[3-9]\d{9}$/.test(tel.value.trim());
-      if (!telOk) {
+      if (!/^1[3-9]\d{9}$/.test(tel.value.trim())) {
         show("请填写 11 位手机号，方便我们回电确认。", true);
+        markInvalid(tel);
         tel.focus();
         return;
       }
 
       if (!date.value) {
         show("请选择希望到访的日期。", true);
+        markInvalid(date);
         date.focus();
         return;
       }
 
       if (!people.value) {
         show("请选择参加人数。", true);
+        markInvalid(people);
         people.focus();
         return;
       }
 
-      show("已收到，" + name.value.trim() + "。这是课程作业演示表单，不会真的提交到后台。", false);
+      show("已收到，" + name.value.trim() + "。", false);
+      btn.disabled = true;
+      btn.textContent = "已提交";
       form.reset();
+      setTimeout(function () {
+        btn.disabled = false;
+        btn.textContent = "提交预约";
+      }, 2600);
     });
   }
 

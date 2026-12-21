@@ -192,33 +192,38 @@
           <li><span>电话</span><div>0838-000-0000</div></li>
           <li><span>交通</span><div>成都东站乘高铁至绵竹南站约 40 分钟，转公交 6 路至年画村</div></li>
         </ul>
+
+        <figure class="aside-media">
+          <img src="images/scene/products.jpg" alt="年画帆布包、门神贴纸、马克杯等可带走的周边">
+          <figcaption>体验课堂与可带走的年画周边</figcaption>
+        </figure>
       </div>
 
       <div class="form-col">
         <div class="alert">
           <span aria-hidden="true">※</span>
-          <p><strong>预约说明：</strong>体验课每周二至周日开放，一场 20 人，需提前一天预约。提交后我们会用短信或 QQ 与你确认；本表单为课程作业演示，不会真实发送。</p>
+          <p><strong>预约说明：</strong>体验课每周二至周日开放，一场 20 人，建议提前三天预约。本表单为课程作业演示，不会真实提交或发送。</p>
         </div>
 
         <form class="form-card" id="booking" novalidate>
           <div class="form-row">
             <div class="field">
-              <label for="name">联系人</label>
-              <input type="text" id="name" name="name" placeholder="怎么称呼你">
+              <label for="name">联系人<span class="req">*</span></label>
+              <input type="text" id="name" name="name" placeholder="怎么称呼你" autocomplete="name">
             </div>
             <div class="field">
-              <label for="tel">手机号</label>
-              <input type="tel" id="tel" name="tel" placeholder="11 位手机号">
+              <label for="tel">手机号<span class="req">*</span></label>
+              <input type="tel" id="tel" name="tel" placeholder="11 位手机号" maxlength="11" inputmode="numeric" autocomplete="tel">
             </div>
           </div>
 
           <div class="form-row">
             <div class="field">
-              <label for="date">到访日期</label>
+              <label for="date">到访日期<span class="req">*</span></label>
               <input type="date" id="date" name="date">
             </div>
             <div class="field">
-              <label for="people">参加人数</label>
+              <label for="people">参加人数<span class="req">*</span></label>
               <select id="people" name="people">
                 <option value="">请选择</option>
                 <option value="1">1 人</option>
@@ -251,7 +256,6 @@
           <div class="field">
             <label for="note">备注</label>
             <textarea id="note" name="note" placeholder="比如：带两个小朋友、想印门神、需要无障碍通道……"></textarea>
-            <p class="hint">本表单为课程作业演示，不会真实提交到服务器。</p>
           </div>
 
           <div class="form-actions">
