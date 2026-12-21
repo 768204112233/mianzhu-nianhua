@@ -1,5 +1,10 @@
-在此文件夹放入：
-  nianhua-video.mp4   演示短片（首页 video 引用，poster 用 images/hero-nianhua.jpg）
+在此文件夹放入本站引用的视频文件：
 
-要求：时长 3 分钟以内，文件不超过 10MB（可用 HandBrake 压到 720P / 1.5Mbps）。
-未放入时，页面会显示封面图与播放器控件，点击不会播放，不影响其他内容。
+1. nianhua-video.mp4   站内工艺短片（首页“一分钟看完一张年画”，五道工序）
+   poster 用 images/hero-nianhua.jpg。
+
+2. demo.mp4            考核验收项目演示视频（首页“项目演示”区块）
+   用于讲解网站设计思路、页面流程与实际成果；录屏时长 3 分钟以内，
+   压缩至 10MB 以内（可用 HandBrake 压到 720P / 1.5Mbps）。
+
+未放入对应视频时，页面会显示占位提示，不影响其他内容播放。

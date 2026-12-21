@@ -809,4 +809,18 @@
   if (year) {
     year.textContent = new Date().getFullYear();
   }
+
+  /* ---------- 10 视频占位：源缺失时显示占位提示 ---------- */
+  document.querySelectorAll(".film-frame").forEach(function (frame) {
+    var video = frame.querySelector("video");
+    var ph = frame.querySelector(".film-placeholder");
+    if (!video || !ph) return;
+    var show = function () { video.style.display = "none"; ph.style.display = "flex"; };
+    video.addEventListener("error", show);
+    video.addEventListener("stalled", show);
+    video.querySelectorAll("source").forEach(function (s) {
+      s.addEventListener("error", show);
+    });
+    if (video.error && video.error.code) show();
+  });
 })();
