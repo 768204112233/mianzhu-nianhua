@@ -37,7 +37,6 @@ GitHub 仓库：https://github.com/768204112233/mianzhu-nianhua
 │   └── nianhua-gallery.mp3   看画配乐 1'00"（AI 生成，作品鉴赏页）
 ├── media/
 │   ├── nianhua-video.mp4     工序短片 0'54" / 1280×720 / 7.7MB（AI 合成）
-│   ├── nianhua-festival.mp4  年节短片 0'41" / 1280×720 / 7.6MB（实拍素材，体验文创页）
 │   └── nianhua-chen.mp4      传承人短片 0'42" / 1280×720 / 2.2MB（图文+旁白）
 ├── ai.txt              生成过程与提示词记录
 └── README.md           本文件
@@ -82,7 +81,6 @@ GitHub 仓库：https://github.com/768204112233/mianzhu-nianhua
 绵竹市人民政府网站、新华网、川观新闻等公开报道。
 八、素材来源与授权
 - 站内插画、作品图：AI 生成（seedream），仅作课程示意，不作商业用途。
-- 年节短片 media/nianhua-festival.mp4：实拍素材取自 Mixkit 免费视频库（竹间红灯笼、舞狮、故宫太和殿、朱墨入水），配乐《Happy Chinese New Year!》取自 Mixkit 免费音乐库，仅保留在这支短片的音轨里（全长版已从站内移除）。Mixkit 许可为免费商用、无需署名。
 - 工序短片 media/nianhua-video.mp4：站内 12 张图片 + 站内配乐合成。
 - 工艺页配乐 audio/nianhua-craft.mp3：AI 生成（古琴散音起句、竹笛中高音、极轻木梆敲击，无二胡与人声，约 56 BPM，1′30″，可循环）。
 - 页脚只保留姓名与地址，班级、学号、邮箱、QQ 均按「首字 + xxx + 末字」脱敏，方便公开演示
