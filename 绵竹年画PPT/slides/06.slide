@@ -1,0 +1,58 @@
+<Slide style={{ padding: 60, background: '#FBF6EA', position: 'relative' }}>
+  <Box style={{ position: 'absolute', top: 0, left: 0, width: 1280, height: 8, background: '#A31F34' }} />
+  <Box style={{ marginBottom: 20 }}>
+    <Text style={{ fontFamily: 'Microsoft YaHei', fontWeight: 'bold', fontSize: 34, color: '#7C1428' }}>针线工艺：五道工序，刀口见功夫</Text>
+    <Box style={{ width: 1160, height: 1, background: '#A31F34', marginTop: 14 }} />
+  </Box>
+
+  {/* 五道工序流程链 */}
+  <Box style={{ background: '#FFFFFF', border: '1px solid #E3D6C2', borderRadius: 4, padding: 20, marginBottom: 16 }}>
+    <Text style={{ fontFamily: 'Microsoft YaHei', fontWeight: 'bold', fontSize: 20, color: '#A31F34', marginBottom: 14 }}>起稿 → 刻版 → 印墨 → 施彩 → 盖花</Text>
+    <Box style={{ flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center' }}>
+      {[
+        { n: '01', t: '起稿', d: '画师落笔定稿' },
+        { n: '02', t: '刻版', d: '梨木上走刀刻线' },
+        { n: '03', t: '印墨', d: '木版印一道墨线' },
+        { n: '04', t: '施彩', d: '手工一笔笔敷色' },
+        { n: '05', t: '盖花', d: '点睛收尾成画' },
+      ].map((s, i) => (
+        <Box key={i} style={{ flexDirection: 'row', alignItems: 'center', gap: 8 }}>
+          <Box style={{ width: 150, background: '#F4EAD8', borderRadius: 4, padding: 12, alignItems: 'center' }}>
+            <Text style={{ fontFamily: 'Times New Roman', fontWeight: 'bold', fontSize: 18, color: '#A31F34' }}>{s.n}</Text>
+            <Text style={{ fontFamily: 'Microsoft YaHei', fontWeight: 'bold', fontSize: 19, color: '#2A2120', marginTop: 4 }}>{s.t}</Text>
+            <Text style={{ fontFamily: 'Microsoft YaHei', fontSize: 13, color: '#6B5850', marginTop: 4, textAlign: 'center' }}>{s.d}</Text>
+          </Box>
+          {i < 4 && <Text style={{ fontFamily: 'Microsoft YaHei', fontSize: 22, color: '#A31F34' }}>→</Text>}
+        </Box>
+      ))}
+    </Box>
+  </Box>
+
+  <Box style={{ flexDirection: 'row', gap: 24, height: 300 }}>
+    {/* 两张工序实景图 */}
+    <Box style={{ width: 520, flexDirection: 'row', gap: 16 }}>
+      <Box style={{ flex: 1, borderRadius: 4, overflow: 'hidden' }}>
+        <Image src="assets/carve.jpg" style={{ width: '100%', height: 210, objectFit: 'cover' }} />
+        <Text style={{ fontFamily: 'Microsoft YaHei', fontSize: 15, color: '#6B5850', marginTop: 8 }}>刻版：刀口见功夫</Text>
+      </Box>
+      <Box style={{ flex: 1, borderRadius: 4, overflow: 'hidden' }}>
+        <Image src="assets/color.jpg" style={{ width: '100%', height: 210, objectFit: 'cover' }} />
+        <Text style={{ fontFamily: 'Microsoft YaHei', fontSize: 15, color: '#6B5850', marginTop: 8 }}>施彩：笔尖见性情</Text>
+      </Box>
+    </Box>
+    {/* 说明 + 技术 */}
+    <Box style={{ flex: 1, gap: 14 }}>
+      <Box style={{ background: '#FFFFFF', border: '1px solid #E3D6C2', borderRadius: 4, padding: 18, flex: 1 }}>
+        <Text style={{ fontFamily: 'Microsoft YaHei', fontWeight: 'bold', fontSize: 20, color: '#A31F34', marginBottom: 8 }}>一张画的家什</Text>
+        <Text style={{ fontFamily: 'Microsoft YaHei', fontSize: 18, color: '#2A2120', lineHeight: 1.6 }}>刻刀、印版、颜料一一展示。木版只印墨线，颜色全靠手工，所以同一块版印出来的画，没有两张一模一样。</Text>
+      </Box>
+      <Box style={{ background: '#7C1428', borderRadius: 4, padding: 18 }}>
+        <Text style={{ fontFamily: 'Microsoft YaHei', fontWeight: 'bold', fontSize: 19, color: '#FBF6EA', marginBottom: 6 }}>这一页用到的技术</Text>
+        <Text style={{ fontFamily: 'Microsoft YaHei', fontSize: 17, color: '#F5E9D5', lineHeight: 1.6 }}>五道工序用有序列表呈现，每一步配实景图和简要说明，顺序清楚。</Text>
+      </Box>
+    </Box>
+  </Box>
+
+  <Text style={{ position: 'absolute', bottom: 18, left: 60, fontFamily: 'Microsoft YaHei', fontSize: 14, color: '#6B5850' }}>绵竹年画 · 课程作业</Text>
+  <Text style={{ position: 'absolute', bottom: 18, right: 60, fontFamily: 'Times New Roman', fontSize: 15, color: '#A31F34' }}>06</Text>
+</Slide>

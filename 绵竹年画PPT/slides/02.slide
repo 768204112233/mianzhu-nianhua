@@ -1,0 +1,36 @@
+<Slide style={{ padding: 60, background: '#FBF6EA', position: 'relative' }}>
+  {/* 顶部朱红细线母题 */}
+  <Box style={{ position: 'absolute', top: 0, left: 0, width: 1280, height: 8, background: '#A31F34' }} />
+  <Box style={{ flexDirection: 'row', gap: 56, height: '100%' }}>
+    {/* 左侧标题栏 */}
+    <Box style={{ width: 340, justifyContent: 'center' }}>
+      <Text style={{ fontFamily: 'Microsoft YaHei', fontSize: 16, color: '#A31F34', letterSpacing: 4, marginBottom: 14 }}>CONTENTS</Text>
+      <Text style={{ fontFamily: 'Microsoft YaHei', eaFontFamily: 'Microsoft YaHei', fontWeight: 'bold', fontSize: 48, color: '#7C1428', lineHeight: 1.2 }}>目录</Text>
+      <Box style={{ width: 64, height: 4, background: '#A31F34', marginTop: 20, marginBottom: 22 }} />
+      <Text style={{ fontFamily: 'Microsoft YaHei', fontSize: 17, color: '#6B5850', lineHeight: 1.8 }}>从一张年画开始，<br />走完一个网站的设计与实现。</Text>
+    </Box>
+    {/* 右侧章节编号块 */}
+    <Box style={{ flex: 1, justifyContent: 'center', gap: 14 }}>
+      {[
+        { no: '01', t: '项目概述', d: '网站定位、内容与价值' },
+        { no: '02', t: '首页设计', d: '轮播、小百科、音视频与配色' },
+        { no: '03', t: '栏目页面', d: '历史 · 工艺 · 作品 · 详情' },
+        { no: '04', t: '匠心与体验', d: '传承人、课程与预约表单' },
+        { no: '05', t: '技术实现', d: '结构、布局与交互汇总' },
+        { no: '06', t: '成果与链接', d: '源码仓库与在线演示' },
+      ].map(item => (
+        <Box key={item.no} style={{ flexDirection: 'row', alignItems: 'center', gap: 20, padding: 14, background: '#FFFFFF', border: '1px solid #E3D6C2', borderRadius: 4 }}>
+          <Box style={{ width: 52, height: 52, background: '#A31F34', justifyContent: 'center', alignItems: 'center', flexShrink: 0 }}>
+            <Text style={{ fontFamily: 'Times New Roman', fontSize: 24, color: '#FFFFFF', fontWeight: 'bold' }}>{item.no}</Text>
+          </Box>
+          <Box>
+            <Text style={{ fontFamily: 'Microsoft YaHei', fontWeight: 'bold', fontSize: 22, color: '#2A2120' }}>{item.t}</Text>
+            <Text style={{ fontFamily: 'Microsoft YaHei', fontSize: 15, color: '#9C8A80', marginTop: 3 }}>{item.d}</Text>
+          </Box>
+        </Box>
+      ))}
+    </Box>
+  </Box>
+  <Text style={{ position: 'absolute', bottom: 18, left: 60, fontFamily: 'Microsoft YaHei', fontSize: 14, color: '#6B5850' }}>绵竹年画 · 课程作业</Text>
+  <Text style={{ position: 'absolute', bottom: 18, right: 60, fontFamily: 'Times New Roman', fontSize: 15, color: '#A31F34' }}>02</Text>
+</Slide>

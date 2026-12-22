@@ -9,3 +9,10 @@ Desktop.ini
 # 临时检查页（调试用，不入库）
 _chk_*.html
 dom.html
+
+# 视频构建中间产物 / PPT 工具缓存 / 会话文件
+.video-build/
+.workbuddy/
+*.miora
+绵竹年画PPT/.cache/
+绵竹年画PPT/.slidep/

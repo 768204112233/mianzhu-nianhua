@@ -1,0 +1,21 @@
+<Slide style={{ padding: 0, background: '#7C1428', position: 'relative' }}>
+  <Image src="assets/cover.jpg" style={{ position: 'absolute', top: 0, left: 0, width: 1280, height: 720, objectFit: 'cover', objectPosition: 'center' }} />
+  <Box style={{ position: 'absolute', top: 0, left: 0, width: 1280, height: 720, background: 'linear-gradient(90deg, rgba(50,12,16,0.92) 0%, rgba(50,12,16,0.70) 60%, rgba(50,12,16,0.35) 100%)' }} />
+  <Box style={{ position: 'absolute', top: 64, left: 76, width: 96, height: 5, background: '#B8892E' }} />
+
+  <Box style={{ position: 'absolute', top: 150, left: 76, width: 1000 }}>
+    <Text style={{ fontFamily: 'Microsoft YaHei', eaFontFamily: 'Microsoft YaHei', fontWeight: 'bold', fontSize: 74, color: '#FBF6EA', textShadow: '0 4px 20px rgba(0,0,0,0.4)' }}>谢谢老师</Text>
+    <Text style={{ fontFamily: 'Microsoft YaHei', fontSize: 22, color: '#E8C9A0', marginTop: 18 }}>以上是《绵竹年画》网站的项目演示，请老师指正。</Text>
+  </Box>
+
+  <Box style={{ position: 'absolute', bottom: 60, left: 76, width: 1128, flexDirection: 'row', gap: 48 }}>
+    <Box style={{ flex: 1 }}>
+      <Text style={{ fontFamily: 'Microsoft YaHei', fontWeight: 'bold', fontSize: 17, color: '#F2C86B', marginBottom: 8 }}>源码仓库</Text>
+      <Text style={{ fontFamily: 'Times New Roman', fontSize: 16, color: '#F0E0C8', lineHeight: 1.5 }}>github.com/768204112233/mianzhu-nianhua</Text>
+    </Box>
+    <Box style={{ flex: 1 }}>
+      <Text style={{ fontFamily: 'Microsoft YaHei', fontWeight: 'bold', fontSize: 17, color: '#F2C86B', marginBottom: 8 }}>在线演示</Text>
+      <Text style={{ fontFamily: 'Times New Roman', fontSize: 16, color: '#F0E0C8', lineHeight: 1.5 }}>768204112233.github.io/mianzhu-nianhua</Text>
+    </Box>
+  </Box>
+</Slide>

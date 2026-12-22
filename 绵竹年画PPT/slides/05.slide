@@ -1,0 +1,58 @@
+<Slide style={{ padding: 60, background: '#FBF6EA', position: 'relative' }}>
+  <Box style={{ position: 'absolute', top: 0, left: 0, width: 1280, height: 8, background: '#A31F34' }} />
+  <Box style={{ marginBottom: 20 }}>
+    <Text style={{ fontFamily: 'Microsoft YaHei', fontWeight: 'bold', fontSize: 34, color: '#7C1428' }}>历史源流：纸从竹来，画从铺子走出去</Text>
+    <Box style={{ width: 1160, height: 1, background: '#A31F34', marginTop: 14 }} />
+  </Box>
+
+  {/* 时间轴 */}
+  <Box style={{ background: '#FFFFFF', border: '1px solid #E3D6C2', borderRadius: 4, padding: 22, marginBottom: 18 }}>
+    <Text style={{ fontFamily: 'Microsoft YaHei', fontWeight: 'bold', fontSize: 21, color: '#A31F34', marginBottom: 16 }}>一条时间线，梳理千年来的起、盛、断、续</Text>
+    <Box style={{ flexDirection: 'row', justifyContent: 'space-between', alignItems: 'flex-start' }}>
+      {[
+        { y: '宋代', t: '已有木版年画生产', c: '#A31F34' },
+        { y: '清代乾嘉', t: '鼎盛：300+ 作坊，年产 1200 万幅', c: '#7C1428' },
+        { y: '2006', t: '列入首批国家级非遗名录', c: '#A31F34' },
+        { y: '2008', t: '地震后重建年画博物馆', c: '#7C1428' },
+        { y: '今天', t: '年画村与年画节，手艺回到人堆里', c: '#3E7C6E' },
+      ].map((n, i) => (
+        <Box key={i} style={{ width: 208, alignItems: 'center' }}>
+          <Box style={{ width: 22, height: 22, borderRadius: 11, background: n.c, marginBottom: 10 }} />
+          <Text style={{ fontFamily: 'Microsoft YaHei', fontWeight: 'bold', fontSize: 17, color: n.c, textAlign: 'center' }}>{n.y}</Text>
+          <Text style={{ fontFamily: 'Microsoft YaHei', fontSize: 14, color: '#6B5850', textAlign: 'center', lineHeight: 1.5, marginTop: 5 }}>{n.t}</Text>
+        </Box>
+      ))}
+    </Box>
+    {/* 轴线 */}
+    <Box style={{ height: 2, background: '#E3D6C2', marginTop: -74, marginBottom: 72 }} />
+  </Box>
+
+  <Box style={{ flexDirection: 'row', gap: 24, height: 250 }}>
+    {/* 四大年画对照 */}
+    <Box style={{ width: 700, background: '#FFFFFF', border: '1px solid #E3D6C2', borderRadius: 4, padding: 20 }}>
+      <Text style={{ fontFamily: 'Microsoft YaHei', fontWeight: 'bold', fontSize: 21, color: '#A31F34', marginBottom: 12 }}>四大木版年画 · 各有一手</Text>
+      <Box style={{ gap: 10 }}>
+        {[
+          ['绵竹', '印线填彩，一版一色，千画千面'],
+          ['杨柳青', '套色印刷，工整细腻'],
+          ['桃花坞', '色彩明快，题材通俗'],
+          ['杨家埠', '线条粗犷，乡土气息浓'],
+        ].map((r, i) => (
+          <Box key={i} style={{ flexDirection: 'row', gap: 12, paddingBottom: 8, borderBottom: i < 3 ? '1px solid #F0E7D8' : 'none' }}>
+            <Text style={{ fontFamily: 'Microsoft YaHei', fontWeight: 'bold', fontSize: 17, color: i === 0 ? '#A31F34' : '#2A2120', width: 90 }}>{r[0]}</Text>
+            <Text style={{ fontFamily: 'Microsoft YaHei', fontSize: 16, color: '#6B5850', flex: 1 }}>{r[1]}</Text>
+          </Box>
+        ))}
+      </Box>
+    </Box>
+    {/* 技术标注 */}
+    <Box style={{ flex: 1, background: '#F4EAD8', borderRadius: 4, padding: 20 }}>
+      <Text style={{ fontFamily: 'Microsoft YaHei', fontWeight: 'bold', fontSize: 21, color: '#7C1428', marginBottom: 12 }}>这一页用到的技术</Text>
+      <Text style={{ fontFamily: 'Microsoft YaHei', fontSize: 18, color: '#2A2120', lineHeight: 1.7 }}>时间线与四大年画对照，用无序列表组织要点，用表格排版对照信息；配合 CSS 的悬停效果，鼠标移上去有反馈。</Text>
+      <Box style={{ width: 48, height: 3, background: '#A31F34', marginTop: 14 }} />
+    </Box>
+  </Box>
+
+  <Text style={{ position: 'absolute', bottom: 18, left: 60, fontFamily: 'Microsoft YaHei', fontSize: 14, color: '#6B5850' }}>绵竹年画 · 课程作业</Text>
+  <Text style={{ position: 'absolute', bottom: 18, right: 60, fontFamily: 'Times New Roman', fontSize: 15, color: '#A31F34' }}>05</Text>
+</Slide>

@@ -1,0 +1,43 @@
+<Slide style={{ padding: 60, background: '#7C1428', position: 'relative' }}>
+  {/* 顶部描金细线 */}
+  <Box style={{ position: 'absolute', top: 0, left: 0, width: 1280, height: 8, background: '#B8892E' }} />
+
+  <Box style={{ marginBottom: 22 }}>
+    <Text style={{ fontFamily: 'Microsoft YaHei', fontWeight: 'bold', fontSize: 36, color: '#FBF6EA' }}>整站技术与成果</Text>
+    <Text style={{ fontFamily: 'Microsoft YaHei', fontSize: 18, color: '#D9B98C', marginTop: 10 }}>技术分散在各页讲解，这里做一次归纳</Text>
+    <Box style={{ width: 100, height: 3, background: '#B8892E', marginTop: 14 }} />
+  </Box>
+
+  {/* 三组 KPI */}
+  <Box style={{ flexDirection: 'row', gap: 20, marginBottom: 22 }}>
+    {[
+      { n: '16', u: '个页面，结构完整', c: '#F2C86B' },
+      { n: '≤3′', u: '分钟演示视频', c: '#FBF6EA' },
+      { n: '≤10', u: 'MB 视频体积', c: '#FBF6EA' },
+    ].map((k, i) => (
+      <Box key={i} style={{ flex: 1, background: 'rgba(255,255,255,0.08)', borderRadius: 4, padding: 20, alignItems: 'center' }}>
+        <Text style={{ fontFamily: 'Times New Roman', fontWeight: 'bold', fontSize: 60, color: k.c, lineHeight: 1 }}>{k.n}</Text>
+        <Text style={{ fontFamily: 'Microsoft YaHei', fontSize: 17, color: '#F0E0C8', marginTop: 10 }}>{k.u}</Text>
+      </Box>
+    ))}
+  </Box>
+
+  {/* 技术归类 */}
+  <Box style={{ flexDirection: 'row', gap: 20, height: 230 }}>
+    <Box style={{ flex: 1, background: '#FFFFFF', borderRadius: 4, padding: 20 }}>
+      <Text style={{ fontFamily: 'Microsoft YaHei', fontWeight: 'bold', fontSize: 20, color: '#A31F34', marginBottom: 10 }}>技术栈</Text>
+      <Text style={{ fontFamily: 'Microsoft YaHei', fontSize: 17, color: '#2A2120', lineHeight: 1.7 }}>HTML5 + CSS3 + 原生 JavaScript，没有使用第三方框架。页面含表格、有序与无序列表、表单，以及音频、视频等多媒体元素。</Text>
+    </Box>
+    <Box style={{ flex: 1, background: '#FFFFFF', borderRadius: 4, padding: 20 }}>
+      <Text style={{ fontFamily: 'Microsoft YaHei', fontWeight: 'bold', fontSize: 20, color: '#A31F34', marginBottom: 10 }}>布局与交互</Text>
+      <Text style={{ fontFamily: 'Microsoft YaHei', fontSize: 17, color: '#2A2120', lineHeight: 1.7 }}>浮动、弹性盒子和网格布局并用，配合悬停效果、过渡动画和响应式断点，在手机、平板和电脑上都能正常浏览。</Text>
+    </Box>
+    <Box style={{ flex: 1, background: '#FFFFFF', borderRadius: 4, padding: 20 }}>
+      <Text style={{ fontFamily: 'Microsoft YaHei', fontWeight: 'bold', fontSize: 20, color: '#A31F34', marginBottom: 10 }}>交互功能</Text>
+      <Text style={{ fontFamily: 'Microsoft YaHei', fontSize: 17, color: '#2A2120', lineHeight: 1.7 }}>导航菜单、图片灯箱、栏目切换、长廊拖动、表单校验、回到顶部，交互都在原生 JS 下实现。</Text>
+    </Box>
+  </Box>
+
+  <Text style={{ position: 'absolute', bottom: 18, left: 60, fontFamily: 'Microsoft YaHei', fontSize: 14, color: '#E8C9A0' }}>绵竹年画 · 课程作业</Text>
+  <Text style={{ position: 'absolute', bottom: 18, right: 60, fontFamily: 'Times New Roman', fontSize: 15, color: '#F2C86B' }}>11</Text>
+</Slide>

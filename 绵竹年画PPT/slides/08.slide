@@ -1,0 +1,32 @@
+<Slide style={{ padding: 60, background: '#FBF6EA', position: 'relative' }}>
+  <Box style={{ position: 'absolute', top: 0, left: 0, width: 1280, height: 8, background: '#A31F34' }} />
+  <Box style={{ marginBottom: 20 }}>
+    <Text style={{ fontFamily: 'Microsoft YaHei', fontWeight: 'bold', fontSize: 34, color: '#7C1428' }}>作品详情：一幅画，讲到底</Text>
+    <Box style={{ width: 1160, height: 1, background: '#A31F34', marginTop: 14 }} />
+  </Box>
+
+  <Box style={{ flexDirection: 'row', gap: 28, height: 470 }}>
+    {/* 左侧大图 */}
+    <Box style={{ width: 540, borderRadius: 4, overflow: 'hidden', background: '#FFFFFF', border: '1px solid #E3D6C2' }}>
+      <Image src="assets/menshen.jpg" style={{ width: '100%', height: 420, objectFit: 'cover' }} />
+      <Text style={{ fontFamily: 'Microsoft YaHei', fontSize: 14, color: '#6B5850', marginTop: 8 }}>门神：秦琼与尉迟恭 · 独立详情页</Text>
+    </Box>
+    {/* 右侧四块说明 */}
+    <Box style={{ flex: 1, gap: 14 }}>
+      {[
+        { t: '题材', d: '大门武门神，秦琼与尉迟恭脸对脸，贴在大门两侧。' },
+        { t: '寓意', d: '镇宅辟邪、守卫门户，画诀说“大门要歪”，要的是威严压得住场。' },
+        { t: '构图', d: '人物放大、左右对称，线条挺拔，色块饱满，最后手工开脸定神。' },
+        { t: '浏览路径', d: '从鉴赏页点画进入详情，返回时原来那张卡片会亮一下，回到用户进来的位置。' },
+      ].map((b, i) => (
+        <Box key={i} style={{ background: i === 3 ? '#7C1428' : '#FFFFFF', border: i === 3 ? 'none' : '1px solid #E3D6C2', borderRadius: 4, padding: 16, flex: 1 }}>
+          <Text style={{ fontFamily: 'Microsoft YaHei', fontWeight: 'bold', fontSize: 20, color: i === 3 ? '#FBF6EA' : '#A31F34', marginBottom: 6 }}>{b.t}</Text>
+          <Text style={{ fontFamily: 'Microsoft YaHei', fontSize: 17, color: i === 3 ? '#F5E9D5' : '#2A2120', lineHeight: 1.55 }}>{b.d}</Text>
+        </Box>
+      ))}
+    </Box>
+  </Box>
+
+  <Text style={{ position: 'absolute', bottom: 18, left: 60, fontFamily: 'Microsoft YaHei', fontSize: 14, color: '#6B5850' }}>绵竹年画 · 课程作业</Text>
+  <Text style={{ position: 'absolute', bottom: 18, right: 60, fontFamily: 'Times New Roman', fontSize: 15, color: '#A31F34' }}>08</Text>
+</Slide>

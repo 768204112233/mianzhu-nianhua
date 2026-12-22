@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>绵竹年画网站演示 · 在线看 PPT</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: "Microsoft YaHei", "PingFang SC", sans-serif;
+      background: #1B1512;
+      color: #F3EBDC;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+    .bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      padding: 16px 26px;
+      background: #2A1A16;
+      border-bottom: 1px solid rgba(220,192,138,.2);
+    }
+    .bar h1 { font-size: 17px; font-weight: 500; letter-spacing: 1px; color: #FBF6EA; }
+    .bar h1 span { color: #DCC08A; font-size: 13px; margin-left: 10px; letter-spacing: 0; }
+    .bar a {
+      color: #DCC08A; text-decoration: none; font-size: 13px;
+      border: 1px solid rgba(220,192,138,.45); padding: 7px 16px; border-radius: 2px;
+      transition: all .25s; white-space: nowrap;
+    }
+    .bar a:hover { background: rgba(220,192,138,.14); }
+    .stage {
+      flex: 1;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 20px;
+      padding: 26px;
+      position: relative;
+    }
+    .nav {
+      flex: 0 0 auto;
+      width: 52px; height: 52px;
+      border: 1px solid rgba(220,192,138,.4);
+      border-radius: 50%;
+      background: rgba(192,151,63,.08);
+      color: #DCC08A;
+      font-size: 24px;
+      cursor: pointer;
+      transition: all .25s;
+    }
+    .nav:hover:not(:disabled) { background: rgba(192,151,63,.22); transform: scale(1.06); }
+    .nav:disabled { opacity: .25; cursor: not-allowed; }
+    .frame {
+      flex: 1 1 auto;
+      max-width: 1180px;
+      display: flex;
+      justify-content: center;
+    }
+    .frame img {
+      width: 100%;
+      max-height: calc(100vh - 190px);
+      object-fit: contain;
+      border: 1px solid rgba(220,192,138,.28);
+      box-shadow: 0 20px 60px rgba(0,0,0,.55);
+      background: #fff;
+    }
+    .dots { display: flex; justify-content: center; gap: 9px; padding: 0 20px 18px; flex-wrap: wrap; }
+    .dots button {
+      width: 11px; height: 11px; border-radius: 50%;
+      border: 1px solid rgba(220,192,138,.55);
+      background: transparent; cursor: pointer; transition: all .2s;
+    }
+    .dots button.on { background: #C0973F; transform: scale(1.3); }
+    .foot {
+      display: flex; align-items: center; justify-content: center; gap: 28px;
+      padding: 0 20px 22px; font-size: 13px; color: #B0A096;
+    }
+    .foot b { color: #FBF6EA; font-weight: 500; font-size: 15px; }
+    .foot a { color: #DCC08A; text-decoration: none; border-bottom: 1px dashed rgba(220,192,138,.5); }
+    @media (max-width: 720px) {
+      .bar { padding: 13px 16px; }
+      .bar h1 { font-size: 14px; }
+      .bar h1 span { display: none; }
+      .stage { gap: 8px; padding: 14px; }
+      .nav { width: 40px; height: 40px; font-size: 19px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="bar">
+    <h1>绵竹年画网站演示 <span>· 汇报 PPT · 12 页</span></h1>
+    <a href="../index.html">← 返回网站</a>
+  </div>
+
+  <div class="stage">
+    <button class="nav" id="prev" aria-label="上一页">‹</button>
+    <div class="frame"><img id="slide" src="slides/ppt-pages/slide_0.jpg" alt="PPT 第 1 页"></div>
+    <button class="nav" id="next" aria-label="下一页">›</button>
+  </div>
+
+  <div class="dots" id="dots"></div>
+  <div class="foot">
+    <span><b id="cur">1</b> / 12</span>
+    <span>← → 方向键翻页</span>
+    <a href="绵竹年画网站演示.pptx" download>需要文件？下载 PPT</a>
+  </div>
+
+  <script>
+    (function () {
+      var total = 12, idx = 0;
+      var img = document.getElementById('slide');
+      var cur = document.getElementById('cur');
+      var dots = document.getElementById('dots');
+      var prev = document.getElementById('prev');
+      var next = document.getElementById('next');
+
+      for (var i = 0; i < total; i++) {
+        var b = document.createElement('button');
+        b.setAttribute('aria-label', '第 ' + (i + 1) + ' 页');
+        b.addEventListener('click', (function (n) { return function () { go(n); }; })(i));
+        dots.appendChild(b);
+      }
+
+      function go(n) {
+        idx = Math.max(0, Math.min(total - 1, n));
+        img.src = 'slides/ppt-pages/slide_' + idx + '.jpg';
+        img.alt = 'PPT 第 ' + (idx + 1) + ' 页';
+        cur.textContent = idx + 1;
+        prev.disabled = idx === 0;
+        next.disabled = idx === total - 1;
+        Array.prototype.forEach.call(dots.children, function (d, i) {
+          d.className = i === idx ? 'on' : '';
+        });
+      }
+      prev.addEventListener('click', function () { go(idx - 1); });
+      next.addEventListener('click', function () { go(idx + 1); });
+      document.addEventListener('keydown', function (e) {
+        if (e.key === 'ArrowLeft') go(idx - 1);
+        if (e.key === 'ArrowRight') go(idx + 1);
+      });
+      go(0);
+    })();
+  </script>
+</body>
+</html>

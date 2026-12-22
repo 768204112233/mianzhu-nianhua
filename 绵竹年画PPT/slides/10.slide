@@ -1,0 +1,49 @@
+<Slide style={{ padding: 60, background: '#FBF6EA', position: 'relative' }}>
+  <Box style={{ position: 'absolute', top: 0, left: 0, width: 1280, height: 8, background: '#A31F34' }} />
+  <Box style={{ marginBottom: 20 }}>
+    <Text style={{ fontFamily: 'Microsoft YaHei', fontWeight: 'bold', fontSize: 34, color: '#7C1428' }}>体验文创：把年画带回家</Text>
+    <Box style={{ width: 1160, height: 1, background: '#A31F34', marginTop: 14 }} />
+  </Box>
+
+  <Box style={{ flexDirection: 'row', gap: 28, height: 470 }}>
+    {/* 左：产品图 + 课程 */}
+    <Box style={{ width: 520, gap: 14 }}>
+      <Box style={{ borderRadius: 4, overflow: 'hidden', background: '#FFFFFF', border: '1px solid #E3D6C2', padding: 10 }}>
+        <Image src="assets/products.jpg" style={{ width: '100%', height: 180, objectFit: 'cover', borderRadius: 2 }} />
+        <Text style={{ fontFamily: 'Microsoft YaHei', fontSize: 15, color: '#6B5850', marginTop: 8 }}>年画周边：把门神和童子印在书签、杯子、帆布袋上</Text>
+      </Box>
+      <Box style={{ background: '#FFFFFF', border: '1px solid #E3D6C2', borderRadius: 4, padding: 18, flex: 1 }}>
+        <Text style={{ fontFamily: 'Microsoft YaHei', fontWeight: 'bold', fontSize: 20, color: '#A31F34', marginBottom: 10 }}>四门动手课程</Text>
+        {[
+          ['10 分钟', '年画拓印体验'],
+          ['半小时', '门神填彩'],
+          ['两小时', '刻版与印线'],
+          ['半天', '完整印制工作坊'],
+        ].map((c, i) => (
+          <Box key={i} style={{ flexDirection: 'row', gap: 12, alignItems: 'center', paddingBottom: 7, borderBottom: i < 3 ? '1px solid #F0E7D8' : 'none' }}>
+            <Text style={{ fontFamily: 'Microsoft YaHei', fontWeight: 'bold', fontSize: 16, color: '#7C1428', width: 80 }}>{c[0]}</Text>
+            <Text style={{ fontFamily: 'Microsoft YaHei', fontSize: 16, color: '#2A2120' }}>{c[1]}</Text>
+          </Box>
+        ))}
+      </Box>
+    </Box>
+    {/* 右：表单技术 */}
+    <Box style={{ flex: 1, background: '#7C1428', borderRadius: 4, padding: 26, justifyContent: 'space-between' }}>
+      <Box>
+        <Text style={{ fontFamily: 'Microsoft YaHei', fontWeight: 'bold', fontSize: 23, color: '#FBF6EA' }}>这一页用到的技术</Text>
+        <Box style={{ width: 56, height: 3, background: '#B8892E', marginTop: 12 }} />
+      </Box>
+      <Box>
+        <Text style={{ fontFamily: 'Microsoft YaHei', fontWeight: 'bold', fontSize: 19, color: '#F2C86B', marginBottom: 8 }}>预约表单</Text>
+        <Text style={{ fontFamily: 'Microsoft YaHei', fontSize: 18, color: '#F5E9D5', lineHeight: 1.7 }}>用 form 加输入框收集姓名、联系方式、时间和课程意向。JS 对必填项、手机号和日期做校验，避免漏填和填错，提交后给出反馈。</Text>
+      </Box>
+      <Box>
+        <Text style={{ fontFamily: 'Microsoft YaHei', fontWeight: 'bold', fontSize: 19, color: '#F2C86B', marginBottom: 8 }}>这一页的其他技术</Text>
+        <Text style={{ fontFamily: 'Microsoft YaHei', fontSize: 18, color: '#F5E9D5', lineHeight: 1.7 }}>课程卡片用弹性盒子排布，窄屏自动换行；图片和文字配合，让「参与」这件事看得见。</Text>
+      </Box>
+    </Box>
+  </Box>
+
+  <Text style={{ position: 'absolute', bottom: 18, left: 60, fontFamily: 'Microsoft YaHei', fontSize: 14, color: '#6B5850' }}>绵竹年画 · 课程作业</Text>
+  <Text style={{ position: 'absolute', bottom: 18, right: 60, fontFamily: 'Times New Roman', fontSize: 15, color: '#A31F34' }}>10</Text>
+</Slide>

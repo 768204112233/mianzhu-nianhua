@@ -1,0 +1,30 @@
+<Slide style={{ padding: 60, background: '#FBF6EA', position: 'relative' }}>
+  <Box style={{ position: 'absolute', top: 0, left: 0, width: 1280, height: 8, background: '#A31F34' }} />
+  <Box style={{ marginBottom: 20 }}>
+    <Text style={{ fontFamily: 'Microsoft YaHei', fontWeight: 'bold', fontSize: 34, color: '#7C1428' }}>匠心传承：把手艺接住的人</Text>
+    <Box style={{ width: 1160, height: 1, background: '#A31F34', marginTop: 14 }} />
+  </Box>
+
+  <Box style={{ flexDirection: 'row', gap: 28, height: 470 }}>
+    <Box style={{ width: 540, borderRadius: 4, overflow: 'hidden', background: '#FFFFFF', border: '1px solid #E3D6C2' }}>
+      <Image src="assets/heritage.jpg" style={{ width: '100%', height: 400, objectFit: 'cover' }} />
+      <Text style={{ fontFamily: 'Microsoft YaHei', fontSize: 14, color: '#6B5850', marginTop: 8 }}>师徒相授：手艺在一双手一双手之间传下去</Text>
+    </Box>
+    <Box style={{ flex: 1, gap: 16 }}>
+      <Box style={{ background: '#FFFFFF', border: '1px solid #E3D6C2', borderRadius: 4, padding: 20, flex: 1 }}>
+        <Text style={{ fontFamily: 'Microsoft YaHei', fontWeight: 'bold', fontSize: 21, color: '#A31F34', marginBottom: 10 }}>传的不是一张画</Text>
+        <Text style={{ fontFamily: 'Microsoft YaHei', fontSize: 19, color: '#2A2120', lineHeight: 1.65 }}>年画的传承不是一个人，而是一条链子：有人刻版，有人开脸，有人整理旧版，有人把它做成今天的生意。页面通过师徒相授的场景照片和文字，讲清这门手艺怎样一代代传下来。</Text>
+      </Box>
+      <Box style={{ background: '#F4EAD8', borderRadius: 4, padding: 18 }}>
+        <Text style={{ fontFamily: 'Microsoft YaHei', fontWeight: 'bold', fontSize: 19, color: '#7C1428', marginBottom: 8 }}>这一页用到的技术</Text>
+        <Text style={{ fontFamily: 'Microsoft YaHei', fontSize: 17, color: '#2A2120', lineHeight: 1.6 }}>除了图文，还用 video 标签嵌入了传承短片，让传承人的故事能看能听。</Text>
+      </Box>
+      <Box style={{ background: '#FFFFFF', border: '1px solid #E3D6C2', borderRadius: 4, padding: 16 }}>
+        <Text style={{ fontFamily: 'Microsoft YaHei', fontSize: 18, color: '#6B5850', lineHeight: 1.6 }}>年画村把作坊搬进景区，年画节把巨幅门神抬上老街——画从墙上下来，回到人堆里。</Text>
+      </Box>
+    </Box>
+  </Box>
+
+  <Text style={{ position: 'absolute', bottom: 18, left: 60, fontFamily: 'Microsoft YaHei', fontSize: 14, color: '#6B5850' }}>绵竹年画 · 课程作业</Text>
+  <Text style={{ position: 'absolute', bottom: 18, right: 60, fontFamily: 'Times New Roman', fontSize: 15, color: '#A31F34' }}>09</Text>
+</Slide>

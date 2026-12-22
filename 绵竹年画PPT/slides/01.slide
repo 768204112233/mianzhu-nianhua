@@ -1,0 +1,25 @@
+<Slide style={{ padding: 0, background: '#7C1428', position: 'relative' }}>
+  {/* 全出血主视觉 */}
+  <Image src="assets/cover.jpg" style={{ position: 'absolute', top: 0, left: 0, width: 1280, height: 720, objectFit: 'cover', objectPosition: 'center' }} />
+  {/* 深色蒙层 */}
+  <Box style={{ position: 'absolute', top: 0, left: 0, width: 1280, height: 720, background: 'linear-gradient(90deg, rgba(50,12,16,0.90) 0%, rgba(50,12,16,0.55) 52%, rgba(50,12,16,0.12) 100%)' }} />
+  {/* 顶部朱红细线 */}
+  <Box style={{ position: 'absolute', top: 64, left: 76, width: 96, height: 5, background: '#B8892E' }} />
+
+  {/* 主标题区 */}
+  <Box style={{ position: 'absolute', top: 110, left: 76, width: 720 }}>
+    <Text style={{ fontFamily: 'Times New Roman', fontSize: 20, color: '#E8C9A0', letterSpacing: 3, marginBottom: 18 }}>MIANZHU NEW YEAR PAINTING · COURSE PROJECT</Text>
+    <Text style={{ fontFamily: 'Microsoft YaHei', eaFontFamily: 'Microsoft YaHei', fontWeight: 'bold', fontSize: 82, color: '#FBF6EA', lineHeight: 1.12, textShadow: '0 4px 20px rgba(0,0,0,0.4)' }}>绵竹年画</Text>
+    <Text style={{ fontFamily: 'Microsoft YaHei', eaFontFamily: 'Microsoft YaHei', fontSize: 27, color: '#F2E2C8', marginTop: 22, lineHeight: 1.5 }}>主题网站 · 项目演示汇报</Text>
+    <Text style={{ fontFamily: 'Microsoft YaHei', eaFontFamily: 'Microsoft YaHei', fontSize: 18, color: '#D9B98C', marginTop: 14 }}>四川绵竹木版年画 · 中国四大木版年画之一 · 首批国家级非物质文化遗产</Text>
+  </Box>
+
+  {/* 底部信息条 */}
+  <Box style={{ position: 'absolute', bottom: 56, left: 76, width: 1128, flexDirection: 'row', justifyContent: 'space-between', alignItems: 'flex-end' }}>
+    <Box>
+      <Text style={{ fontFamily: 'Microsoft YaHei', fontSize: 17, color: '#F0E0C8', lineHeight: 1.7 }}>课程：弘扬中国传统文化　　制作人：李雪</Text>
+      <Text style={{ fontFamily: 'Microsoft YaHei', fontSize: 15, color: '#CBAE86', marginTop: 4 }}>汇报时间：2026 年 12 月</Text>
+    </Box>
+    <Text style={{ fontFamily: 'Times New Roman', fontSize: 15, color: '#CBAE86' }}>SICHUAN · MIANZHU</Text>
+  </Box>
+</Slide>
